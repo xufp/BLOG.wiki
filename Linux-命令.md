@@ -13,3 +13,5 @@ Linux常用性能分析工具，实时显示进程占用资源状况
 * %MEM：进程使用的物理内存和总内存的百分比
 * TIME+：该进程启动后占用的总的CPU时间，即占用CPU使用时间的累加值。
 * COMMAND：进程启动命令名称
+
+虚拟内存、物理内存、共享内存区别：http://blog.csdn.net/rebirthme/article/details/50402082
